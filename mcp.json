@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "deep_researcher_agent": {
+      "command": "python",
+      "args": [
+        "--directory",
+        // Path .........,
+        "run",
+        "server.py"
+      ],
+      "env": {
+        "NEBIUS_API_KEY": "your_nebius_api_key_here",
+        "SGAI_API_KEY": "your_scrapegraph_api_key_here"
+      }
+    }
+  }
+}
