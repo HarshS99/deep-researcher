@@ -118,7 +118,7 @@ Add the following configuration to your .cursor/mcp.json or Claude/claude_deskto
       "command": "python",
       "args": [
         "--directory",
-        "/Your/Path/to/directory/awesome-ai-apps/advance_ai_agents/deep_researcher_agent",
+        "put the path",
         "run",
         "server.py"
       ],
